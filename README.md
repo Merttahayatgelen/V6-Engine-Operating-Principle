@@ -89,3 +89,5 @@ Power and torque are important factors in engine performance.
 The power and torque values of V6 engines vary depending on the manufacturer and engine model.
 
 Higher torque can help a vehicle accelerate more easily, especially at lower engine speeds. Power and torque also change depending on engine speed (RPM).
+
+In four-stroke engines, the ignition method is different for gasoline and diesel engines. In gasoline engines, ignition occurs using a spark plug, while in diesel engines, the fuel ignites automatically due to compression.
